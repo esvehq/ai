@@ -3,7 +3,7 @@
   "name": "esve-plugins",
   "description": "Plugins from Esve. Run your books with Claude: invoicing, receipts, reconciliation, sales tax prep and month end close.",
   "owner": {
-    "name": "Esve",
+    "name": "Esve Inc.",
     "url": "https://esve.co"
   },
   "plugins": [
