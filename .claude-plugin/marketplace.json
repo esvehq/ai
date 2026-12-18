@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "esve-plugins",
+  "description": "Plugins from Esve. Run your books with Claude: invoicing, receipts, reconciliation, sales tax prep and month end close.",
+  "owner": {
+    "name": "Esve",
+    "url": "https://esve.co"
+  },
+  "plugins": [
+    {
+      "name": "esve",
+      "displayName": "Esve Accounting",
+      "source": "./providers/claude/plugin",
+      "description": "Run your books in Esve from a conversation. Capture receipts, send and chase invoices, enter bills, reconcile the bank, prep GST/HST, close the month and hand your accountant a clean year end package. You approve anything that posts, sends or pays.",
+      "category": "finance",
+      "tags": ["accounting", "bookkeeping", "invoicing", "receipts", "expenses", "reconciliation", "month-end", "gst-hst", "small-business"]
+    }
+  ]
+}

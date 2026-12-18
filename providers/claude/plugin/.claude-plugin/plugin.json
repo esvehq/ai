@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "esve",
+  "displayName": "Esve Accounting",
+  "version": "0.1.0",
+  "description": "Run your books in Esve from a conversation. Capture receipts, send and chase invoices, enter bills, reconcile the bank, prep GST/HST, close the month and hand your accountant a clean year end package. You approve anything that posts, sends or pays.",
+  "author": {
+    "name": "Esve",
+    "url": "https://esve.co"
+  },
+  "homepage": "https://esve.co",
+  "repository": "https://github.com/esvehq/ai",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://esve.co/privacy",
+  "keywords": [
+    "esve",
+    "accounting",
+    "bookkeeping",
+    "invoicing",
+    "receipts",
+    "expenses",
+    "bank reconciliation",
+    "month end close",
+    "gst",
+    "hst",
+    "sales tax",
+    "financial statements",
+    "small business"
+  ]
+}
