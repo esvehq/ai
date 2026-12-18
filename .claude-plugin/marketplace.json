@@ -13,6 +13,7 @@
       "source": "./providers/claude/plugin",
       "description": "Run your books in Esve from a conversation. Capture receipts, send and chase invoices, enter bills, reconcile the bank, prep GST/HST, close the month and hand your accountant a clean year end package. You approve anything that posts, sends or pays.",
       "category": "finance",
+      "license": "MIT",
       "tags": ["accounting", "bookkeeping", "invoicing", "receipts", "expenses", "reconciliation", "month-end", "gst-hst", "small-business"]
     }
   ]
